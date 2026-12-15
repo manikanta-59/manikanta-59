@@ -1,5 +1,5 @@
 # 💫 About Me:
-👋 About Me<br>🎓 B.Tech Computer Science graduate with 1 year of internship experience<br>📊 Aspiring Data Analyst passionate about turning data into actionable insights<br>💻 Skilled in SQL, Python, Pandas, Excel, Power BI & Data Visualization<br>📈 Currently building real-world data analytics projects<br>🚀 Actively looking for entry-level Data Analyst opportunities<br>🌱 Always learning, building, and improving
+👋 About Me<br>🎓 B.Tech Computer Science graduate with 1 year of internship experience<br>📊 Aspiring Data Analyst passionate about turning data into actionable insights<br>💻 Skilled in SQL, Python, Pandas, GenAi , ML, Excel, Power BI & Data Visualization<br>📈 Currently building real-world data analytics projects<br>🚀 Actively looking for entry-level Data Analyst opportunities<br>🌱 Always learning, building, and improving
 
 
 ## 🌐 Socials:
